@@ -1,0 +1,1 @@
+Phase 1 starter. Add your hero image as images/hero.jpg

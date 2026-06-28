@@ -1,0 +1,1 @@
+Phase 2 adds responsive CSS, JS, and improved homepage.

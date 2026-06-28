@@ -1,0 +1,1 @@
+Phase 3 adds the About Us page. Phase 4 adds the Products page and shared premium styling.

@@ -1,0 +1,31 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:#17110d;color:#fff;line-height:1.7}
+header{background:#221712;padding:18px 0;position:sticky;top:0;z-index:100}
+.container{width:90%;max-width:1100px;margin:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+.logo{color:#d4af37;font-size:28px;font-weight:bold}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+nav a:hover{color:#d4af37}
+.hero{padding:90px 0;text-align:center;background:#2c2119}
+.hero h1{font-size:52px;margin-bottom:10px}
+.hero p{font-size:18px;color:#eee}
+.btn{display:inline-block;background:#d4af37;color:#111;padding:12px 22px;text-decoration:none;border-radius:6px;font-weight:bold}
+.section{padding:70px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#241b16;padding:24px;border-radius:10px;border:1px solid #3a2d25}
+.card h3{color:#d4af37;margin-top:0}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.image-placeholder{height:260px;border-radius:12px;background:#3a2d25;display:flex;align-items:center;justify-content:center;color:#d4af37;font-weight:bold}
+.timeline{display:grid;gap:16px;margin-top:24px}
+.timeline-item{background:#211814;border-left:3px solid #d4af37;padding:16px 18px;border-radius:8px}
+.mission-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.product-card{background:#241b16;border-radius:12px;overflow:hidden;border:1px solid #3a2d25}
+.product-image{height:180px;background:#3a2d25;display:flex;align-items:center;justify-content:center;color:#d4af37;font-weight:bold}
+.product-content{padding:20px}
+.product-content h3{margin-top:0;color:#d4af37}
+.specs{list-style:none;padding:0;margin:16px 0}
+.specs li{padding:6px 0;border-bottom:1px solid #3a2d25}
+.cta{padding:60px 0;text-align:center;background:#221712}
+footer{background:#0f0b09;padding:24px 0;text-align:center;color:#cbb}
+@media(max-width:900px){.grid,.mission-grid,.product-grid,.two-col{grid-template-columns:1fr}.hero h1{font-size:38px}.topbar{flex-direction:column;gap:12px}nav a{margin:0 10px}}
